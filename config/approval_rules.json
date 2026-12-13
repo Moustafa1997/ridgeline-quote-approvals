@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "timezone": "America/Chicago",
+  "approval": {
+    "specialist_max_discount_pct": 15,
+    "regional_manager_max_discount_pct": 25,
+    "net_total_threshold_usd": 25000,
+    "roles": {
+      "specialist": "quote_specialist",
+      "regional_manager": "regional_manager",
+      "vp": "vp_sales"
+    }
+  },
+  "review": {
+    "min_extraction_confidence": 0.85,
+    "max_stock_age_hours": 24,
+    "max_export_age_hours": 36
+  },
+  "stock": {
+    "timeout_ms": 2000,
+    "max_attempts": 4,
+    "backoff_base_ms": 500,
+    "backoff_max_ms": 4000,
+    "max_parts_per_call": 50
+  },
+  "duplicates": {
+    "window_hours": 24
+  }
+}

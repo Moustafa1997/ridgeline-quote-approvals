@@ -1,0 +1,37 @@
+{
+  "name": "ridgeline-quote-approvals",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "pricing": "tsx scripts/print-pricing.ts",
+    "stock": "tsx scripts/check-stock.ts",
+    "process": "tsx src/process.ts",
+    "start": "tsx src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moustafa1997/ridgeline-quote-approvals.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Moustafa1997/ridgeline-quote-approvals/issues"
+  },
+  "homepage": "https://github.com/Moustafa1997/ridgeline-quote-approvals#readme",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
